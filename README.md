@@ -12,12 +12,12 @@ Noise2Void自监督盲点去噪，网络结构基于散射小波Unet或UNet模�
 
 # 去噪结果对比 
 
-        scattering unet 去噪解决  
+        scattering unet 去噪结果图  
 
 ![image](./scat_unet.png)                      
 
 
-        unet 去噪解决   
+        unet 去噪结果图 
 
 ![image](./unet.png)                    
 
